@@ -618,6 +618,7 @@ Architecture: all
 Priority: optional
 Depends: radxa-system-config,
          radxa-system-config-kernel-cmdline-ttyfiq0,
+         rsetup-config-aic8800-ttys1,
          radxa-system-config-aic8800-sdio-dkms,
          rsetup-config-thermal-governor-step-wise,
          ${misc:Depends},
