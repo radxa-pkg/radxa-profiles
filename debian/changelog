@@ -1,3 +1,15 @@
+radxa-profiles (0.4.54) noble; urgency=medium
+
+  [ Xinming Chen ]
+  * feat: add Radxa RK3572 profile
+  * feat: configure fan control and recommend the RK3572 vendor profile
+  * feat: enable AIC8800 Bluetooth on RK3572
+
+  [ Ken ]
+  * fix: update rock 5d profile
+
+ -- "Radxa Computer (Shenzhen) Co., Ltd." <dev@radxa.com>  Mon, 28 Dec 2026 06:59:37 +0000
+
 radxa-profiles (0.4.53) noble; urgency=medium
 
   [ Stephen Chen ]
